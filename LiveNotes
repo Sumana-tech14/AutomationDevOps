@@ -1,0 +1,44 @@
+
+Maven
+
+maven is a Build/Project management tool
+
+Maven Project Execution
+=============================
+1. Using pom.xml
+2. Using CLI
+3. Using jenkins
+
+
+Setup Part
+====================
+1. Plugins
+==============
+a. Compiler plugin
+https://maven.apache.org/plugins/maven-compiler-plugin/
+
+b. Surefire Plugin
+https://maven.apache.org/surefire/maven-surefire-plugin/
+
+c. Goals to execute maven
+=============================
+Goals(certain Actions)
+
+1. clean Goal
+=====================
+To delete reports from target folder
+
+
+2. Test Goal
+======================
+To test Project
+
+
+3. Install Goal
+=========================
+Installation of required files test
+
+
+https://maven.apache.org/guides/index.html
+
+
