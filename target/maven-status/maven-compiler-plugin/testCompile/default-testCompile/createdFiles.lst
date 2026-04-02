@@ -1,0 +1,5 @@
+com\CRMPages\HomePage.class
+com\CRMPages\LoginPage.class
+com\CRMTests\HomePageTestCase.class
+com\CRMTests\BaseClass.class
+com\CRMTests\LoginPageTestCase.class

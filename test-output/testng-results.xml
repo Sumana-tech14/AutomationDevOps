@@ -2,40 +2,40 @@
 <testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-03-31T16:47:54 IST" name="Suite" finished-at="2026-03-31T16:48:44 IST" duration-ms="49853">
+  <suite started-at="2026-04-02T12:15:22 IST" name="Suite" finished-at="2026-04-02T12:17:10 IST" duration-ms="108384">
     <groups>
     </groups>
-    <test started-at="2026-03-31T16:47:54 IST" name="HomePageTest" finished-at="2026-03-31T16:48:23 IST" duration-ms="29276">
+    <test started-at="2026-04-02T12:15:22 IST" name="HomePageTest" finished-at="2026-04-02T12:16:38 IST" duration-ms="76061">
       <class name="com.CRMTests.HomePageTestCase">
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.CRMTests.HomePageTestCase@3e92efc3]" started-at="2026-03-31T16:47:54 IST" name="setup" finished-at="2026-03-31T16:48:21 IST" duration-ms="26438" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.CRMTests.HomePageTestCase@3e92efc3]" started-at="2026-04-02T12:15:22 IST" name="setup" finished-at="2026-04-02T12:16:35 IST" duration-ms="73899" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyUrl()[pri:1, instance:com.CRMTests.HomePageTestCase@3e92efc3]" started-at="2026-03-31T16:48:21 IST" name="verifyUrl" finished-at="2026-03-31T16:48:21 IST" duration-ms="25" status="PASS">
+        <test-method signature="verifyUrl()[pri:1, instance:com.CRMTests.HomePageTestCase@3e92efc3]" started-at="2026-04-02T12:16:36 IST" name="verifyUrl" finished-at="2026-04-02T12:16:36 IST" duration-ms="300" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyUrl -->
-        <test-method signature="verifyTitle()[pri:2, instance:com.CRMTests.HomePageTestCase@3e92efc3]" started-at="2026-03-31T16:48:21 IST" name="verifyTitle" finished-at="2026-03-31T16:48:21 IST" duration-ms="16" status="PASS">
+        <test-method signature="verifyTitle()[pri:2, instance:com.CRMTests.HomePageTestCase@3e92efc3]" started-at="2026-04-02T12:16:36 IST" name="verifyTitle" finished-at="2026-04-02T12:16:36 IST" duration-ms="137" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyTitle -->
-        <test-method signature="verifySignInLink()[pri:3, instance:com.CRMTests.HomePageTestCase@3e92efc3]" started-at="2026-03-31T16:48:21 IST" name="verifySignInLink" finished-at="2026-03-31T16:48:23 IST" duration-ms="1830" status="PASS">
+        <test-method signature="verifySignInLink()[pri:3, instance:com.CRMTests.HomePageTestCase@3e92efc3]" started-at="2026-04-02T12:16:36 IST" name="verifySignInLink" finished-at="2026-04-02T12:16:38 IST" duration-ms="1479" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifySignInLink -->
       </class> <!-- com.CRMTests.HomePageTestCase -->
     </test> <!-- HomePageTest -->
-    <test started-at="2026-03-31T16:48:25 IST" name="LoginPageTest" finished-at="2026-03-31T16:48:44 IST" duration-ms="18697">
+    <test started-at="2026-04-02T12:16:38 IST" name="LoginPageTest" finished-at="2026-04-02T12:17:10 IST" duration-ms="31564">
       <class name="com.CRMTests.LoginPageTestCase">
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.CRMTests.LoginPageTestCase@7722c3c3]" started-at="2026-03-31T16:48:25 IST" name="setup" finished-at="2026-03-31T16:48:42 IST" duration-ms="16328" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.CRMTests.LoginPageTestCase@7722c3c3]" started-at="2026-04-02T12:16:38 IST" name="setup" finished-at="2026-04-02T12:17:03 IST" duration-ms="24694" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="pageSetup()[pri:0, instance:com.CRMTests.LoginPageTestCase@7722c3c3]" started-at="2026-03-31T16:48:42 IST" name="pageSetup" finished-at="2026-03-31T16:48:43 IST" duration-ms="983" status="PASS">
+        <test-method is-config="true" signature="pageSetup()[pri:0, instance:com.CRMTests.LoginPageTestCase@7722c3c3]" started-at="2026-04-02T12:17:03 IST" name="pageSetup" finished-at="2026-04-02T12:17:05 IST" duration-ms="1908" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- pageSetup -->
-        <test-method signature="validateLogin()[pri:0, instance:com.CRMTests.LoginPageTestCase@7722c3c3]" started-at="2026-03-31T16:48:43 IST" name="validateLogin" finished-at="2026-03-31T16:48:44 IST" duration-ms="1375" status="PASS">
+        <test-method signature="validateLogin()[pri:0, instance:com.CRMTests.LoginPageTestCase@7722c3c3]" started-at="2026-04-02T12:17:05 IST" name="validateLogin" finished-at="2026-04-02T12:17:10 IST" duration-ms="4952" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- validateLogin -->

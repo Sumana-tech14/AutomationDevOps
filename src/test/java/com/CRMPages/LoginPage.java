@@ -3,6 +3,8 @@ package com.CRMPages;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
+import com.CRMUtility.Utility;
+
 public class LoginPage 
 {
 	private WebDriver driver;
@@ -27,6 +29,7 @@ public class LoginPage
 		driver.findElement(pwd).sendKeys(ps);
 		driver.findElement(chkBox).click();
 		driver.findElement(btn).click();
+		Utility.getScreenshot(driver);
 		return driver.getCurrentUrl();
 	}
 
